@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website - Rom Almario</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a2918083a7.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/lone logo.png" alt="logo">
+                <ul>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li> 
+                </ul>
+            </nav>
+            <div class="header-text">
+                <p>UI/UX/Video Editor</p>
+                <h1>Hi, I'm <span>Rom</span><br>Almario From The Philippines</h1>   
+            </div>
+        </div>
+    </div>
+    
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/romskirt.jpg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Rom Deryck Lagunda Almario is an aspiring IT college student with a passion for technology and gaming. Born with an insatiable curiosity for how things work, 
+                    Rom has always been drawn to the intricate world of computers and software development. Currently pursuing a degree in Information Technology, 
+                    Rom is dedicated to mastering the skills necessary to thrive in the fast-paced and ever-evolving field of technology. Beyond the classroom, 
+                    Rom finds joy and relaxation in the virtual realms of computer games. With a diverse gaming repertoire that includes titles such as Valorant, Dota 2, Genshin Impact, and more, 
+                    Rom embraces the strategic challenges and immersive experiences offered by these virtual worlds. Whether coordinating with teammates to achieve victory or exploring fantastical landscapes solo, 
+                    Rom approaches gaming with a blend of skill, creativity, and determination. While Rom may not yet have a list of formal accomplishments to showcase, 
+                    his journey as a student and a gamer is just beginning. With each challenge he faces and every obstacle he overcomes, Rom is laying the foundation for future success. 
+                    Driven by a desire to learn, grow, and make a positive impact in the world of technology, Rom is poised to achieve great things in the days ahead.</p>
+
+                        <div class="tab-titles">
+                            <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+                            <p class="tab-links" onclick="opentab('Experience')">Experience</p>
+                            <p class="tab-links" onclick="opentab('Education')">Education</p>
+                        </div>
+                        <div class="tab-contents active-tab" id="Skills">
+                            <ul>
+                                <li><span>Photo Editing</span><br>Designing and Editing Photos.</li>
+                                <li><span>Videography</span><br>Videographing and Montage.</li>
+                                <li><span>Video Editing</span><br>Editing Any Kinds of Videos.</li>
+                            </ul>
+                        </div>
+                        <div class="tab-contents" id="Experience">
+                            <ul>
+                                <li><span>2019</span><br>Learned Video Editing.</li>
+                                <li><span>2020</span><br>Learned Videography and Montage.</li>
+                                <li><span>2024</span><br>Learned Photo Editing.</li>
+                            </ul>
+                        </div>
+                        <div class="tab-contents" id="Education">
+                            <ul>
+                                <li><span>2016</span><br>Elementary - Lumban Acadamy - Nitanny School Inc.</li>
+                                <li><span>2019</span><br>High School - Lumban Acadamy - Niranny School Inc.</li>
+                                <li><span>2021</span><br>Senior High School - STI Sta Cruz.</li>
+                            </ul>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Videography</h2>
+                    <p>Videography is the art and process of capturing moving images on electronic media such as videotape, digital memory, or solid-state storage devices. 
+                    It encompasses everything from planning and shooting to editing and producing videos for various purposes, including entertainment, education, marketing, documentation, and more. 
+                    Videography can range from small-scale projects created by individuals or small teams to large-scale productions involving extensive crew, equipment, and resources. 
+                    It requires a combination of technical skills, artistic vision, and storytelling ability to effectively convey messages, evoke emotions, and engage audiences through the medium of video.</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-video"></i>
+                    <h2>Video Editing</h2>
+                    <p>Video editing is the process of manipulating and rearranging video footage, audio, and visual effects to create a cohesive and polished final product. 
+                    It's a crucial step in the post-production phase of videography and involves combining individual video clips into a seamless sequence, refining the overall structure and timing, and 
+                    enhancing the visual and auditory elements to achieve the desired result. Video editing requires technical proficiency with editing software, as well as a keen eye for detail, creativity, and 
+                    storytelling ability to transform raw footage into a compelling and visually engaging video presentation.</p>
+                </div>
+                <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>Photo Editing</h2>
+                    <p>Photo editing is the process of enhancing or manipulating digital images to improve their appearance, correct imperfections, or achieve a desired artistic effect. 
+                    It involves using specialized software to adjust various aspects of a photograph, such as color, exposure, composition, and sharpness, to create a visually appealing final image. 
+                    Photo editing requires a combination of technical skill, artistic vision, and attention to detail to transform raw images into visually stunning works of art. 
+                    It allows photographers and artists to express their creativity, enhance their photos, and create memorable visual experiences for their audiences.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/work-1.jpg">
+                <div class="layer">
+                    <h3>The History</h3>
+                </div>
+            </div>
+            <div class="work">
+                <video controls loop src="video/work-2.mp4"></video>
+                <h3>Call of Duty Edit</h3>
+            </div>
+            <div class="work">
+                <img src="images/work-3.jpg">
+                <div class="layer">
+                    <h3>The Luci Editors Community Recruiment</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p><i class="fa-solid fa-paper-plane"></i> romalmario2@gmail.com</p>
+                <p><i class="fa-solid fa-square-phone"></i> 09567724718</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/romalmario.almario"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://twitter.com/noquemacuh3936"><i class="fa-brands fa-square-twitter"></i></a>
+                    <a href="https://www.instagram.com/ryu.luci/"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+<script>
+
+var tablinks = document.getElementsByClassName("tab-links");
+var tabcontents = document.getElementsByClassName("tab-contents");
+
+function opentab(tabname){
+    for(tablink of tablinks){
+        tablink.classList.remove("active-link");
+    }
+    for(tabcontent of tabcontents){
+        tabcontent.classList.remove("active-tab");
+    }
+    event.currentTarget.classList.add("active-link");
+    document.getElementById(tabname).classList.add("active-tab");
+}
+
+</script>
+
+</body>
+</html>

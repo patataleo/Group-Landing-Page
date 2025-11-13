@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joyce Page</title>
+    <style>
+        body {
+            background-image: url('bg10.jpg'); 
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh; 
+            margin: 0;
+            padding: 0;
+            display: flex; 
+            justify-content: center; /* Center content horizontally */
+            align-items: center; /* Center content vertically */
+            flex-direction: column; /* Stack elements vertically */
+            color: #fff; 
+            text-align: center;
+            font-family: 'Cascadia Code', sans-serif;
+        }
+        h1 {
+            font-size: 90px;
+            margin-bottom: 30px; /* Add margin to create space below h1 */
+        }
+        h2 {
+            font-size: 24px;
+        }
+        a {
+            color: #fff; 
+        }
+    </style>
+</head>
+<body>
+    <h1>Getting to know Joyce </h1>
+    <h2><a href="new_portfolio.html">Who is she?</a></h2>
+</body>
+</html>

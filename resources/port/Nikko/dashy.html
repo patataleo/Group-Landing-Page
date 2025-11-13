@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="  en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dashy_css.css" />
+
+    <style>
+      html {scroll-behavior: smooth;}
+      </style>
+
+    <title>Nikko Virtudez | Profile</title>
+  </head>
+
+  <body>
+    
+    <nav>
+      <div class="nav__content">
+        <div class="logo"><a href="#">Nikko</a></div>
+        <label for="check" class="checkbox">
+          <i class="ri-menu-line"></i>
+        </label>
+        <input type="checkbox" name="check" id="check" />
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#more">More</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id= "home" class="section">
+      <div class="section__container">
+        <div class="content">
+          <p class="subtitle">Hi there,</p>
+          <h1 class="title">
+            I'm <span>Nikko Virtudez,<br /></span>an IT Student.
+          </h1>
+          <div class="action__btns">
+            <a href= "#about">Continue</a>
+          </div>
+        </div>
+        <div class="image">
+          <img src="./nikko_pics/ako.jpg" alt="profile" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section__container_about">
+        <div class="section__container">
+          <div class="content_about"> 
+            <p class="abt_text"> Loves to play music. Easy to get along with. </p>
+            <p class="abt_text"> Play some melody by my side, we'll have a nice jam.</p>
+            <p class="abt_text"> Don't know what to do when bored, might try to learn how to code.</p>
+          </div>
+        <div class="content_about">
+          <div class="slider">
+            <!-- Slider content goes here -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="more" class="section">
+    <div class="section__container_about">
+        <div class="section__container">
+          <div class="content">
+            <div class="slider_more">
+              <div class="images_more">
+                  <input type="radio" name="slide" id="img1" checked>
+                  <input type="radio" name="slide" id="img2">
+                  <input type="radio" name="slide" id="img3">
+      
+                  <img src="./nikko_pics/music_pref.png" class="m1" alt="img1">
+                  <img src="./nikko_pics/car.png" class="m2" alt="img2">
+                  <img src="./nikko_pics/hobby.png" class="m3" alt="img3">
+              </div>
+              <div class="dots">
+                  <label for="img1"></label>
+                  <label for="img2"></label>
+                  <label for="img3"></label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </body>
+</html>

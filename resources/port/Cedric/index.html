@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <nav id="desktop-nav">
+      <div class="logo">Cedric</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#escapes">Escapes</a></li>
+          <li><a href="#movies">Movies</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo">John Doe</div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#escapes" onclick="toggleMenu()">escapes</a></li>
+          <li><a href="#movies" onclick="toggleMenu()">Movies</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="./assets/profile-pic.png" alt="John Doe profile picture" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hello, I'm</p>
+        <h1 class="title">Cedric Bagaipo</h1>
+        <p class="section__text__p2">An aspiring Millionaire</p>
+        <div class="btn-container">
+          <button
+            class="btn btn-color-2"
+            <!--onclick="window.open('./assets/resume-example.pdf')"
+          >
+            Download CV
+          </button>
+          <button class="btn btn-color-1" onclick="location.href='./#contact'">
+            Contact Info
+          </button>
+        </div>
+        <div id="socials-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="My LinkedIn profile"
+            class="icon"
+            onclick="location.href='https://linkedin.com/'"
+          />
+          <img
+            src="./assets/github.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="location.href='https://github.com/'"
+          />
+          <img
+            src="./assets/instagram.png"
+            alt="My Github profile"
+            class="icon"
+            onclick="location.href='https://www.instagram.com/cedrizzz_/'"
+          />
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <p class="section__text__p1">Get To Know More</p>
+      <h1 class="title">About Me</h1>
+      <div class="section-container">
+        <div class="section__pic-container">
+          <img
+            src="./assets/Halftoner by Studio 2am.jpg"
+            alt="Profile picture"
+            class="about-pic"
+          />
+        </div>
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="./assets/bitcoin.png"
+                alt="escapes icon"
+                class="icon"
+              />
+              <h3>Cryptocurrency</h3>
+              <p>6+ months <br />cryptocurrency trading</p>
+            </div>
+            <div class="details-container">
+              <img
+                src="./assets/education.png"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>Books</h3>
+              <p>I love reading<br />Self-development and Comics</p>
+            </div>
+          </div>
+          <div class="text-container">
+            <p>
+              Hi, I'm Cedric, a 20-year-old with a passion for crypto trading, self-development books, and manhwa comics. Crypto trading started as a curiosity but quickly became a thrilling adventure, keeping me hooked with its dynamic market trends and strategic decisions. I also love diving into self-development books, which guide me in personal growth and help me become a better version of myself. On the lighter side, manhwa comics offer a perfect escape with their vibrant stories and imaginative worlds
+            </p>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#escapes'"
+      />
+    </section>
+    <section id="escapes">
+      <p class="section__text__p1">Explore My</p>
+      <h1 class="title">Escapes</h1>
+      <div class="escapes-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="escapes-sub-title">Indoor Activities</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="escapes icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Trading</h3>
+                  <p>Crypto</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="escapes icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Playing</h3>
+                  <p>Games</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="escapes icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Reading</h3>
+                  <p>Books</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="escapes icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Meditate</h3>
+                  <p>Morning</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="escapes icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Chores</h3>
+                  <p>Household</p>
+                </div>
+              </article>
+              <article>
+                
+                
+              </article>
+            </div>
+          </div>
+          <div class="details-container">
+            <h2 class="escapes-sub-title">Outdoor Activities</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="escapes icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Running</h3>
+                  <p>Daily running</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="escapes icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Gala</h3>
+                  <p>Kahit saan</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="escapes icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Swimming</h3>
+                  <p>Mag ilog</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="escapes icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Eating</h3>
+                  <p>StreetFoods</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='#Movies'"
+      />
+    </section>
+    <section id="Movies">
+      <p class="section__text__p1">Browse My Top 3</p>
+      <h1 class="title">Movies</h1>
+      <div class="escapes-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/Nob.png"
+                alt="Project 1"
+                class="project-img"
+              />
+            </div>
+            <h2 class="escapes-sub-title project-title">Nobody(2021)</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                Trailer
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                Watch
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/Joy.png"
+                alt="Project 2"
+                class="project-img"
+              />
+            </div>
+            <h2 class="escapes-sub-title project-title">Inside Out(2015)</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+              Trailer
+            </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+              Watch
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/note.png"
+                alt="Project 3"
+                class="project-img"
+              />
+            </div>
+            <h2 class="escapes-sub-title project-title">The Notebook(2004)</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+                Trailer
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/'"
+              >
+              Watch
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='#contact'"
+      />
+    </section>
+    <section id="contact">
+      <p class="section__text__p1">Get in Touch</p>
+      <h1 class="title">Contact Me</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            src="./assets/email.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="mailto:examplemail@gmail.com">bagaipocedric20@gmail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./assets/linkedin.png"
+            alt="LinkedIn icon"
+            class="icon contact-icon"
+          />
+          <p><a href="https://www.linkedin.com">LinkedIn</a></p>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#escapes">Escapes</a></li>
+            <li><a href="#Movies">Movies</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p>Copyright &#169; 2024 Cedric Bagaipo. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
